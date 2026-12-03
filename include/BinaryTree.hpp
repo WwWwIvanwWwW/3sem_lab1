@@ -1,10 +1,13 @@
 #pragma once
+#include <concepts>
 #include <memory>
 #include <sstream>
 #include <string>
 
 enum class Order { LNR, LRN, NLR, NRL, RLN, RNL };
-template <typename Key, typename T> class BinaryTree
+template <typename Key, typename T>
+	requires std::totally_ordered<Key>
+class BinaryTree
 {
   private:
 	struct BinaryNode {
