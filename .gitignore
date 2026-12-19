@@ -5,4 +5,3 @@ build/
 *.cache
 .cache/
 .clang-format
-doc/
